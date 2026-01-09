@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+  <head> 
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!--boot strap icon-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!--style css-->
+    <link rel="stylesheet" href="style.css">
+    <title>Ecomerce Website</title>
+    </head>
+    <body id="top">
+      <!--nav bar-->
+      <section class="header_menu" id="header_menu">
+        <div class="container-fluid px-0 shadow">
+        
+      <nav class="navbar navbar-expand-lg bg-dark border-bottom border-body" data-bs-theme="dark" >
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">
+            <img src="shopping-cart-with-house-logo-vector-52083478.avif"  width="60px" >
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="product.html">Product</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="category.html">category</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="about.html">About Us</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="contact.html">Contact Us</a>
+              </li>
+              
+                </ul>
+              </li>
+              
+            </ul>
+               
+       
+
+
+
+            <div class="search mr-3" >
+              <a href="search.html" class="btn btn-sm btn-outline-primary"> Search</a>
+          </div>  
+           <div class="cart">
+          <a  href="cart.html">
+            <i class="bi bi-cart-dash-fill" 
+            ></i><span class="badge badge-pill badge-primary">24</span>
+          </a>
+          </div>
+              
+      
+          </div>
+        </div>
+      </nav>
+      </div>
+   
+    </section>
+
+                     <section class="cart py-5 my-5" id="cart">
+                        <div class="container">
+                            <div class="section_title text-center mb-5">
+                                <h1 class="text-capitalize">Cart</h1>
+                            </div>
+                            <div class="row bg_cart_1 rounded">
+                                  <!--grid-->
+                                  <div class="col-lg-8 bg_checkout_1 border-bottom  rounded">
+                                    <!--card-->
+                                    <div class="mb-3">
+                                        <div class="pt-4">
+                                            <h5 class="mb-4">Cart (<span>2</span> items)</h5>
+
+
+
+                                        <div class="row mb-4">
+                                            <div class="col-md-5 col-lg-3 col-xl-3">
+                                                <div class="rounded mb-3 mb-md-0">
+                                                    <img class="img-fluid w-100 rounded" src="clothes1.avif" alt="sample">
+                                                </div>
+                                            </div>
+                                            <div class="col-md-7 col-lg-9 col-xl-9">
+                                                <div>
+                                                    <div class="d-flex justify-content-between">
+                                                        <div>
+                                                            <h5>Combo Men Accessiores</h5>
+                                                            <p class="mb-3 text-muted text-uppercase small">Shrits -red</p>
+                                                            <p class="mb-3 text-muted text-uppercase small">Color -red</p>
+                                                            <p class="mb-3 text-muted text-uppercase small">Size -M</p>
+                                                        </div>
+                                                        <div>
+                                                            <div class="mb-0 w-100">
+                                                                <button
+                                                                onclick="this.parentNode.querySelector('input[type=number]').stepDown()"
+                                                                class="btn btn-sm btn-outline-primary">
+                                                                <i class="bi bi-dash-square-fill"></i>
+                                                                </button>
+                                                                  <input class="quantity text-center" min="0" max="10" name="quantity" value="1" type="number">
+                                                               
+                                                                <button
+                                                                onclick="this.parentNode.querySelector('input[type=number]').stepUp()"
+                                                                class="btn btn-sm btn-outline-primary">
+                                                                <i class="bi bi-plus-square-fill"></i>
+                                                            </button>
+                                                            </div>
+                                                            <small class="form-text text-muted text-center">
+                                                                (Note,1 piece)
+                                                            </small>
+                                                        </div>
+                                                    </div>
+                                                    <div class="d-flex justify-content-between align-items-center">
+                                                        <div>
+                                                            <a href="javascript:;" type="button" class="small text-uppercase mr-3">
+                                                                <i class="bi bi-trash"></i> Remove item</a>
+                                                        </div>
+                                                        <p class="mb-0"><span><strong id="summary">Rs 17.99</strong></span></p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            </div>
+                                           <hr class="mb-4">
+                                           <div class="row mb-4">
+                                            <div class="col-md-5 col-lg-3 col-xl-3">
+                                                <div class="rounded mb-3 mb-md-0">
+                                                    <img class="img-fluid w-100 rounded" src="clothes7.avif" alt="sample">
+                                                </div>
+                                            </div>
+
+
+
+                                                                                                                                                                                                                                                                                                                        
+                                            <div class="col-md-7 col-lg-9 col-xl-9">
+                                                <div>
+                                                    <div class="d-flex justify-content-between">
+                                                        <div>
+                                                            <h5>Combo Men Accessiores</h5>
+                                                            <p class="mb-3 text-muted text-uppercase small">Shrits -red</p>
+                                                            <p class="mb-3 text-muted text-uppercase small">Color -red</p>
+                                                            <p class="mb-3 text-muted text-uppercase small">Size -M</p>
+                                                        </div>
+                                                        <div>
+                                                            <div class="mb-0 w-100">
+                                                                <button
+                                                                onclick="this.parentNode.querySelector('input[type=number]').stepDown()"
+                                                                class="btn btn-sm btn-outline-primary">
+                                                                <i class="bi bi-dash-square-fill"></i>
+                                                                </button>
+                                                                  <input class="quantity text-center" min="0" max="10" name="quantity" value="1" type="number">
+                                                               
+                                                                <button
+                                                                onclick="this.parentNode.querySelector('input[type=number]').stepUp()"
+                                                                class="btn btn-sm btn-outline-primary">
+                                                                <i class="bi bi-plus-square-fill"></i>
+                                                            </button>
+                                                            </div>
+                                                            <small class="form-text text-muted text-center">
+                                                                (Note,1 piece)
+                                                            </small>
+                                                        </div>
+                                                    </div>
+                                                    <div class="d-flex justify-content-between align-items-center">
+                                                        <div>
+                                                            <a href="javascript:;" type="button" class="small text-uppercase mr-3">
+                                                                <i class="bi bi-trash"></i> Remove item</a>
+                                                        </div>
+                                                        <p class="mb-0"><span><strong id="summary">Rs 17.99</strong></span></p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            </div>
+                                           
+
+
+
+
+
+
+                                        
+                                        
+                                    </div>
+                                  </div>
+                            
+                                 </div>
+
+                           <div class="col-lg-4 bg_checkout_1 rounded ">
+                                <!--card-->
+                                <div class="mb-3">
+                                  <div class="pt-4">
+                                    <h5 class="mb-3">order summary</h5>
+                                    <ul class="list-group list-group-flush">
+                                        <li 
+                                             class="list-group-item d-flex justify-content-between align-items-center border-0 px-0 pb-2">
+                                            <span>Product name 1</span>
+                                            <span>x2</span>
+                                            <span>Rs 25.98</span>
+                                        </li>
+                                        <li 
+                                             class="list-group-item d-flex justify-content-between align-items-center border-0 px-0 pb-2">
+                                            <span>Product name 1</span>
+                                            <span>x2</span>
+                                            <span>Rs 25.98</span>
+                                        </li>
+                                        <li  
+                                           class="list-group-item d-flex justify-content-between align-items-center border-top px-0 pb-2">
+                                           <div>
+                                             <strong>Total amount</strong>
+                                            <strong>
+                                                <p class="mb-0">(including VAT)</p>
+                                            </strong>
+                                            </div>
+                                            <span><strong>Rs 53.98</strong></span>
+                                        </li>
+                                    </ul>
+                                    <a href="checkout.html" class="btn btn-primary btn-block">G0 to Checkout</a>
+                                  </div>
+                                </div>
+                                <!--card-->
+                            </div> 
+                             <!--grid-->
+                        
+                        
+                        </div>
+                       </div>
+
+                     </section>
+
+
+
+
+
+
+            <hr>
+     <!--footer-->
+     <section class="footer_section pt-5 pb-2" id="footer_section">
+        <footer>
+          <div class="container-fluid">
+            <div class="row">
+              <div class="col-md-3 col-6 pl-5 pl-small-15">
+                <div class="footer_title">
+                  <a href="index.html"><img src="shopping-cart-with-house-logo-vector-52083478.avif" width="150px" class="img-fluid" alt="logo"></a>
+                </div>
+                <div>
+                  Lorem ipsum dolor sit, amet consectetur adipisicing elit. Reiciendis voluptate pariatur ad ipsum, labore iure!
+                </div>
+              </div>
+
+              <div class="col-md-3 col-6">
+                <div class="footer_title pt-3 mb-3">
+                  <h3>Quick Links</h3>
+                </div>
+                <div class="footer_links">
+                  <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="javascript:;">Offers & Discounts</a></li>
+                    <li><a href="javascript:;">Get Coupon</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="col-md-3 col-6">
+                <div class="footer_title pt-3 mb-3">
+                  <h3>New Product</h3>
+                </div>
+                <div class="footer_links">
+                  <ul>
+                    <li><a href="javascript:;">Women Cloth</a></li>
+                    <li><a href="javascript:;">Fashion Accessories</a></li>
+                    <li><a href="javascript:;">Men Accessories</a></li>
+                    <li><a href="javascript:;">Rubber made Toys</a></li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="col-md-3 col-6">
+                <div class="footer_title pt-3 mb-3">
+                  <h3>Support</h3>
+                </div>
+                <div class="footer_links">
+                  <ul>
+                    
+                    <li><a href="javascript:;">Frequently Asked Question</a></li>
+                    <li><a href="javascript:;">Terms & Conditions</a></li>
+                    <li><a href="javascript:;">Privacy Policy</a></li>
+                    <li><a href="javascript:;">Report a Payment Issue</a></li>
+                  </ul>
+                </div>
+              </div>
+
+
+
+
+
+            </div>
+          </div>
+
+
+          <div class="border-top">
+            <h6 class="text-center mt-3">Copyright @2020 All rights reserved</h6>
+          </div>
+        </footer>
+       
+      </section>
+      <div class="backtop">
+        <a id="button" href="#top" class="btn btn-lg btn-outline-danger" role="button">
+          <i class="bi bi-file-arrow-up-fill"></i>
+        </a>
+      </div>
+      <!--footer ends-->
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+
+</body>
+</html>
